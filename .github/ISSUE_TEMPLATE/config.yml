@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security reports
+    url: https://github.com/4mfrk6tsgv-spec/moshu-releases/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately by email.
+  - name: Website and commercial plans
+    url: https://moshu.moshi.xin/
+    about: Product information, pricing, and activation.
